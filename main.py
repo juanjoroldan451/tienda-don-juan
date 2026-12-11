@@ -80,6 +80,16 @@ def producto_mas_vendido():
     )
 
 
+def cantidad_productos_vendidos():
+
+    total_cantidad = 0
+
+    for venta in ventas:
+
+        total_cantidad += venta["cantidad"]
+
+    print(f"Cantidad total de productos vendidos: {total_cantidad}")
+
 while True:
 
     mostrar_menu()
